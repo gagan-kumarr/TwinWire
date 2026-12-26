@@ -1,0 +1,28 @@
+TwinWire 0.5.1 | Windows 11 x64 and Android 8+
+
+1. Run TwinWire-Setup-0.5.1-x64.exe. It includes the .NET runtime.
+   The installer checks for VB-CABLE. It does not install any drivers.
+   If needed, install VB-CABLE from https://vb-audio.com/Cable/
+   Enable CABLE Input (VB-Audio Virtual Cable), not just CABLE In 16ch.
+
+2. Install Android SDK Platform Tools from
+   https://developer.android.com/tools/releases/platform-tools
+   Put adb.exe and its supporting files in C:\platform-tools or on PATH.
+
+3. Copy TwinWire-Android-0.5.1.apk to your phone and open it.
+   The APK is also in the Android installer folder in the TwinWire Start menu.
+   If replacing an earlier debug build, uninstall that build first.
+   Only allow installation from a trusted source.
+
+4. Connect one Bluetooth output per device. Select Bluetooth for phone media.
+   Enable USB debugging, connect a USB data cable, unlock the phone and
+   authorize your trusted PC. Open TwinWire on Windows.
+
+5. Wait for Streaming. Applications using Windows default audio now share
+   playback. This includes notifications and calls. Use Test clicks to check
+   timing and choose Auto sync or Manual sync.
+
+6. Stop sharing before unplugging. Disable USB debugging when not needed.
+   Remove TwinWire via Windows Installed apps and uninstall the APK separately.
+
+Source and support: https://github.com/gagan-kumarr/TwinWire
